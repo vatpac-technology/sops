@@ -48,9 +48,9 @@ Due to the surrounding mountainous terrain, the following restrictions are to be
 #### Departures
 There is no separation "built in" to the arrival and departure procedures at NFFN. NFFNA should always be assessing the potential for conflicts between departing and arriving aircraft, noting:
 
-- Aircraft departing **Runway 20** on the **ALPHA**, **CHARLIE**, **DELTA** and **HOTEL** SIDs only make a turn upon reaching `A025`. The exact point an aircraft will commence their turn cannot be assured.
-- Aircraft departing via the **ECHO**, **FOXTROT** and **GOLF** SIDs will track outbound to cross **MI NDB** at or above `A030`, directly in conflict with arrivals descending to `A030` on the Runway 02 ILS approach.
-- Aircraft departing via the **DELTA** and  **CHARLIE** SIDs will climb to cross **NN VOR** at or above `A050`, directly in conflict with arrivals on the Runway 02 ILS, Twelve North VOR or Twin NDB approach.
+- Aircraft departing **Runway 20** on the **ALPHA**, **CHARLIE**, and **HOTEL** SIDs only make a turn upon reaching `A025`. The exact point an aircraft will commence their turn cannot be assured.
+- Aircraft departing via the **GOLF** SID will track outbound directly in conflict with arrivals descending to `A030` on the Runway 02 ILS approach.
+- Aircraft departing via the **CHARLIE** SID will climb to cross **NN VOR** at or above `A050`, directly in conflict with arrivals on the Runway 02 ILS, Twelve North VOR or Twin NDB approach.
 
 <figure markdown>
 ![NFFN 02A20D Track Comparison](../img/nffn_02a20d_conflicts.png){ width="700" }
@@ -69,7 +69,7 @@ Upon receiving a '[Next](../../../../controller-skills/coordination/#boundary)' 
     <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "FJI211, traffic inbound, call you back"  
     <span class="hotline">**NFFN ADC** -> **NFFNA**</span>: "Copy"  
     ...  
-    <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "via MI NDB for the visual RWY 02, FJA82"  
+    <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "via PATLA for the visual RWY 02, FJA82"  
     <span class="hotline">**NFFN ADC** -> **NFFNA**</span>: "FJA82, Visual RWY 02"  
     ...  
     <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "FJI211, unrestricted"  
@@ -106,7 +106,7 @@ Voiceless for all aircraft:
 - With ADES **NFFN**; and
 - Assigned `A070`; and
 - When **Runway 02** is in use for arrivals:
-	- Tracking from **AGTOS**, **AGTAG**, **VIBEX**, **TUTMU** or **AGUTA** DCT **MI NDB**; or
+	- Tracking from **AGTOS**, **AGTAG**, **VIBEX**, **TUTMU** or **AGUTA** DCT **PATLA**; or
 	- Tracking from **BEGIT**, **ISMOP**, **GUSOS**, **PAGBO**, **TARON**, **KALPO** or **BEDOK** DCT **NN VOR**.
 - When **Runway 20** is in use for arrivals:
 	- Assigned a STAR.
@@ -135,7 +135,7 @@ IFR aircraft will be cleared for the coordinated approach (Instrument or Visual)
 VFR aircraft require a level readback.
 
 !!! phraseology
-    <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "via MI NDB for the ILS RWY 02, JST119"  
+    <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "via PATLA for the ILS RWY 02, JST119"  
     <span class="hotline">**NFFN ADC** -> **NFFNA**</span>: "JST119, ILS RWY 02"
 	
 ### NFNAA

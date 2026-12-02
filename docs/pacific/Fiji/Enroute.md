@@ -60,7 +60,7 @@ Voiceless for all aircraft:
 - With ADES **NFFN**; and
 - Assigned `A070`; and
 - When **Runway 02** is in use for arrivals:
-	- Tracking *from* any of the following points, DCT **MI NDB**;
+	- Tracking *from* any of the following points, DCT **PATLA**;
     	- **AGTOS**
     	- **AGTAG**
     	- **VIBEX**
