@@ -186,7 +186,7 @@ Jet aircraft should be the relevant SIDs corresponding to their planned SID term
 | Via | Preferred SID |
 | ---- | ------------ |
 | TUTRI<br>KABAR^ | **ALPHA** |
-| BIDNA<br>PANDO<br>MAKSO<br>GODAP<br>LUPLO<br>EXORA<br>NAVUA |  **CHARLIE** |
+| BIDNA<br>PANDO<br>LATIT<br>MAKSO<br>GODAP<br>LUPLO<br>EXORA<br>NAVUA |  **CHARLIE** |
 | BEACH<br>ALBAB<br>TEPEK<br>VIPOB | **GOLF** |
 | NA VOR | **HOTEL** | 
 
