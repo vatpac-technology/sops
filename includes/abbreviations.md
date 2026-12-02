@@ -281,8 +281,6 @@
 *[NVVVA]: Vila Tower (TCU)
 *[NFFNA]: Nadi Approach
 *[NFNAA]: Nausori Approach
-*[MI NDB]: Momi
-*[VK NDB]: Navakai
 *[ACE]: Academy
 *[ADI]: Admiralty Island
 *[ADWD]: Adventure World

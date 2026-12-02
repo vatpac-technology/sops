@@ -49,7 +49,7 @@ The view of the terminal from the control tower is restricted, and Gates 1 to 5 
 ### Reciprocal Runway Operations in IMC
 When instrument approaches are in use to Runway 02, and visual separation is not possible due to the weather conditions, do not issue a takeoff clearance to an aircraft departing Runway 20 if:
 
-- An aircraft arriving on the **ILS** or **TWIN NDB** approach has commenced their procedural turn, or has reached **MI NDB**.
+- An aircraft arriving on the **ILS** or **TWIN NDB** approach has commenced their procedural turn, or has reached **PATLA**.
 - An aircraft arriving on the **RNP** approach has reached **FNNSI**.
 
 ## Local Procedures
@@ -59,7 +59,7 @@ Departures from Runway 02 and Runway 09 require non-standard manoeuvres due to t
 Aircraft departing Runway 02 are required to commence a left turn to heading 260° before the DER. Aircraft departing Runway 09 are required to turn right heading 270° after take-off.
 
 !!! note
-	This departure procedure means aircraft will be flying west towards the NN VOR-MI NDB track, regardless of the aircraft's destination. Take care to ensure positive separation between these departures and any aircraft performing an instrument approach.
+	This departure procedure means aircraft will be flying west towards the NN VOR-PATLA track, regardless of the aircraft's destination. Take care to ensure positive separation between these departures and any aircraft performing an instrument approach.
 
 ### Night Restrictions
 By night, the use of **Runway 09** for takeoffs and **Runway 27** for landings is **not** permitted. Refer to the [Runway Modes](#runway-modes) for acceptable runway configurations at night.
@@ -181,31 +181,22 @@ Due to the surrounding mountainous terrain, the following restrictions are to be
 | 27 | Left |
 
 ## SID Selection
-There are several Procedural SIDs at NFFN which terminate at the same waypoint. During normal operations, aircraft should be assigned SIDs according to the priorities set out below, unless the pilot requests a specific departure. 
+Jet aircraft should be the relevant SIDs corresponding to their planned SID terminus.
+
+| Via | Preferred SID |
+| ---- | ------------ |
+| TUTRI<br>KABAR^ | **ALPHA** |
+| BIDNA<br>PANDO<br>MAKSO<br>GODAP<br>LUPLO<br>EXORA<br>NAVUA |  **CHARLIE** |
+| BEACH<br>ALBAB<br>TEPEK<br>VIPOB | **GOLF** |
+| NA VOR | **HOTEL** | 
 
 Jet Aircraft **not** planned via any of these waypoints shall receive amended routing via the most appropriate SID terminus, unless the pilot indicates they are unable to accept a Procedural SID. These aircraft will receive a **visual** departure.
 
-| Via | Preferred SID | 2nd | 3rd |
-| ---- | ------------ | ----| ---- |
-| TUTRI<br>KABAR^ | **ALFA** | | |
-| BIDNA<br>PANDO<br>MAKSO |  **CHARLIE** | | |
-| GODAP<br>LUPLO<br>EXORA | **DELTA** | **CHARLIE** | |
-| NA VOR<br>NAVUA | **HOTEL** | **ECHO** | **DELTA**/**CHARLIE**† |
-| AGTOS | **FOXTROT** | | |
-| BEACH<br>ALBAB<br>TEPEK<br>VIPOB | **GOLF** | | |
-
 !!! note
 	^ When the [Tiliva Training Area](#tiliva-training-area) is active, aircraft tracking via KABAR shall be assigned the **CHARLIE** SID, NN VOR transition, thence direct KABAR.
-	
-	† Aircraft planned via an airway commencing at **MELEB** shall be assigned the **DELTA** SID. Aircraft planned via an airway commencing at **NN VOR** shall be assigned the **CHARLIE** SID.
 
 !!! warning "Important"
     OzStrips will autofill the **preferred SID** only. Controllers must ensure the correct SID is selected based on the conditions laid out in this section.
-
-During busy periods NFFNA and NFFN ADC may coordinate and lower-priority departures for better traffic management purposes.
-
-!!! example
-	NFFNA might choose to coordinate assigning aircraft departing Runway 27 the CHARLIE SID in lieu of the HOTEL or ECHO SIDs to avoid conflicts with a sequence of Runway 02 arrivals from the southeast.
 
 ## ATIS
 ### Approach Expectation
@@ -231,7 +222,7 @@ IFR aircraft will be cleared for the coordinated approach (Instrument or Visual)
 VFR aircraft require a level readback.
 
 !!! phraseology
-    <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "via MI NDB for the ILS RWY 02, JST119"  
+    <span class="hotline">**NFFNA** -> **NFFN ADC**</span>: "via PATLA for the ILS RWY 02, JST119"  
     <span class="hotline">**NFFN ADC** -> **NFFNA**</span>: "JST119, ILS RWY 02"
 
 <!---## Charts --->
