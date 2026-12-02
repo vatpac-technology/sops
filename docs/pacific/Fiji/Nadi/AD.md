@@ -188,7 +188,7 @@ Jet aircraft should be the relevant SIDs corresponding to their planned SID term
 | TUTRI<br>KABAR^ | **ALPHA** |
 | BIDNA<br>PANDO<br>LATIT<br>MAKSO<br>GODAP<br>LUPLO<br>EXORA<br>NAVUA |  **CHARLIE** |
 | BEACH<br>ALBAB<br>TEPEK<br>VIPOB | **GOLF** |
-| NA VOR | **HOTEL** | 
+| NA VOR | **HOTEL** (Runway 20 only)<br>**CHARLIE** | 
 
 Jet Aircraft **not** planned via any of these waypoints shall receive amended routing via the most appropriate SID terminus, unless the pilot indicates they are unable to accept a Procedural SID. These aircraft will receive a **visual** departure.
 
