@@ -57,6 +57,13 @@ INL is responsible for **DOS**, **GOL**, **SDY**, **BUR**, and **NSA** when they
     !!! tip
         If choosing *not* to provide a top down service, consider publishing a pre-formatted **ATIS Zulu** for the aerodrome, to inform pilots about the airspace reclassification.
 
+
+### Extending
+Normal extension rules apply, including the ability to extend to [HWE](../../oceanic/TSN.md#howe-hwe). HWE is a non-standard subsector that sits within TSN. Unlike TSN, it operates as a **VHF surveillance** sector when it is open/extended to.
+
+!!! note
+    Controllers must not extend from a domestic enroute sector to an oceanic sector, and as such, must not extend to any other TSN subsector.
+
 ## Departure and Arrival Procedures
 
 ### YAMB
