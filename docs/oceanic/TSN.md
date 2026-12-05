@@ -30,21 +30,25 @@ The Primary Communication Method for TSN is [CPDLC](../../client/cpdlc). Voice m
 
 #### Extending
 !!! warning "Important"
-    TSN (and its subsectors) are **not permitted** to extend to any adjacent Domestic/International sectors
+    TSN, COL, and FLD are **not permitted** to [extend](../../controller-skills/extending/#enroute) to any adjacent domestic enroute or international sectors.
+	
+	HWE **is permitted** to extend to any domestic enroute sector, and vice versa. HWE is not permitted to extend to any international sectors. Due to limitations in VHF/HF coupling, HWE **cannot** extend to adjacent HF units.
 
 ### Howe (HWE)
-HWE is a non-standard subsector that sits within TSN. Unlike TSN, it operates as a **VHF Surveillance** sector when it is open.
-
-Due to limitations in VHF/HF coupling, HWE **cannot** extend to adjacent HF units.
-
-#### Sector Ownership
-Due to limitations in vatSys, TSN cannot relinquish sector ownership of the HWE sector when HWE is online. Tracks inbound to HWE airspace will appear as Blue Announced tracks to both TSN and HWE.
+HWE is a non-standard subsector that sits within TSN. Unlike TSN, it operates as a **VHF surveillance** sector when it is open.
 
 ### Coral (COL)
-The COL subsector includes the AGGG and ANAU FIRs. These FIRs **do not** have their own positions, and **cannot** be split off from COL.
+The COL subsector includes the AGGG and ANAU FIRs above `F245`.
+
+In the AGGG FIR [AGGG FIS](../../pacific/Solomon-Islands/honiara) provides FIS services below `F245`. Within the ANAU FIR, all airspace below `F245` is uncontrolled and no ATS is provided.
+
+COL is **not permitted** to provide top-down FIS services within the either the AGGG or ANAU FIR. 
+
+!!! phraseology
+    **COL**: "RON002, leave controlled airspace descending. Passing `F245` control services terminate, frequency change approved."
 
 ## Surveillance Coverage
-Limited surveillance coverage exists for aircraft in CTA greater than **250nm** from LHI. [Procedural Standards](../../separation-standards/procedural/) must be implemented **prior** to losing surveillance coverage
+Limited surveillance coverage exists for aircraft in CTA greater than **250nm** from Lord Howe Island. [Procedural Standards](../../separation-standards/procedural/) must be implemented **prior** to losing surveillance coverage.
 
 ## Local Procedures
 ### Special Use Airspace
@@ -76,6 +80,22 @@ Aircraft leaving HWE in it's surveillance configuration must have their identifi
 
 !!! phraseology
     **HWE**: "UAE845, identification terminated, report position to Brisbane Radio, 124.65"
+	
+### AGGG FIS
+#### Leaving CTA
+All other aircraft leaving TSN(COL) airspace will be **heads-up** coordinated to AGGG FIS. Upon receiving coordination, AGGG FIS should provide a traffic statement.
+
+!!! phraseology
+    <span class="hotline">**COL** -> **AGGG FIS**</span>: "ANG80, left `F360` descending. Estimate PAKMI time 25"  
+    <span class="hotline">**AGGG FIS** -> **COL**</span>: "ANG80, no reported IFR traffic"  
+	<span class="hotline">**COL** -> **AGGG FIS**</span>: "Copy, no traffic"  
+	
+#### Entering CTA
+Heads-up coordination is required for **all aircraft** entering TSN(COL) CTA from AGGG Glass G airspace. Heads-up coordination must be completed prior to handoff however, best practice is to complete the coordination as soon as possible.
+
+!!! phraseology
+    <span class="hotline">**AGGG FIS** -> **COL**</span>: "QFA358 departed AGGH time 15, estimate RIPNA time 20"  
+    <span class="hotline">**COL** -> **AGGG FIS**</span>: "QFA358."  
 
 ### NWWWA/NVVVA
 The vertical limits of CTA within TSN and NWWWA/NVVVA mean it is not possible for an aircraft to transit directly from either TCU into TSN CTA and vice versa. As per [Standard coordination procedures](../../controller-skills/coordination/#octa-coordination) no coordination is required, provided there are no changes to route or level within **5 mins** to boundary.
