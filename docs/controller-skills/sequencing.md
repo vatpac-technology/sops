@@ -169,7 +169,7 @@ As an alternative to vectoring and holding, controllers may reroute aircraft via
 Predictable Sequencing waypoints may also be referred to as Continuous Descent Operations (CDO) waypoints.
 
 
-Predictable Sequencing waypoints have been defined for aircraft inbound to Perth (in [HYD](../../enroute/melbourne/HYD) airspace), Brisbane (in [KEN](../../enroute/brisbane/KEN) airspace), Sydney (in [ARL](../../enroute/brisbane/ARL) airspace), and Melbourne (in [BLA](../../enroute/melbourne/BLA) and [HUO](../../enroute/melbourne/HUO) airspace).
+Predictable Sequencing waypoints have been defined for aircraft inbound to Perth (in [HYD](../../enroute/melbourne/HYD/#predictable-sequencing-waypoints) airspace), Brisbane (in [KEN](../../enroute/brisbane/INL/#predictable-sequencing-waypoints) airspace), Sydney (in [MNN](../../enroute/brisbane/MNN/#predictable-sequencing-waypoints) airspace), and Melbourne (in [BLA](../../enroute/melbourne/BLA/#predictable-sequencing-waypoints) and [HUO](../../enroute/melbourne/HUO/#predictable-sequencing-waypoints) airspace).
 
 <figure markdown>
 ![Predictable Sequencing waypoints](img/cdo_n774_m636.png){ width="500" }
