@@ -30,8 +30,8 @@ Heads-up coordination is required for **all aircraft** entering TSN(COL)/NVVVA C
     <span class="hotline">**AGGG FIS** -> **COL**</span>: "QFA358 departed AGGH time 15, estimate RIPNA time 20"  
     <span class="hotline">**COL** -> **AGGG FIS**</span>: "QFA358."  
 
-##### Leaving CTA
-All other aircraft coming from TSN(COL)/NVVVA CTA will be **heads-up** Coordinated to AGGG FIS. Upon receiving coordination, AGGG GIS should provide a traffic statement.
+#### Leaving CTA
+All other aircraft coming from TSN(COL)/NVVVA CTA will be **heads-up** Coordinated to AGGG FIS. Upon receiving coordination, AGGG FIS should provide a traffic statement.
 
 !!! phraseology
     <span class="hotline">**COL** -> **AGGG FIS**</span>: "ANG80, left `F360` descending. Estimate PAKMI time 25"  

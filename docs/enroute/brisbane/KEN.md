@@ -70,7 +70,7 @@ Aircraft assigned the **same runway** inbound via:
 Must be considered to be on the **same STAR** for sequencing purposes. That is, they must be at least **2 minutes** apart at their respective Feeder fixes.
 
 #### Sequencing
-Sequencing arrivals into YBCG is a joint responsibility of the subsectors of KEN. Initial sequencing actions should be performed by all sectors, with fine tuning and any holding required issued by KEN/BAR. 
+Sequencing arrivals into YBCS is a joint responsibility of the subsectors of KEN. Initial sequencing actions should be performed by all sectors, with fine tuning and any holding required issued by KEN/BAR. 
 
 ### YBTL
 #### STAR Assignment
