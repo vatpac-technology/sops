@@ -8,7 +8,7 @@
 
 | Name               | ID           | Callsign             | Frequency            | Login ID       |
 | ------------------ | ------------ | -------------------- | -------------------- | -------------- |
-| **Honiara FIS**    | **AGGG FIS** | **Honiara Radio**    | **124.625 (11.339)** | **AGGG_FSS**   |
+| **Honiara FIS**    | **AGGG FIS** | **Honiara Radio**    | **121.300 (11.339)** | **AGGG_FSS**   |
 
 ## Airspace
 <figure markdown>
