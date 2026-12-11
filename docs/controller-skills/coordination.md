@@ -553,5 +553,23 @@ Voice coordination to **International** units shall be done in the following for
     <span class="coldline">**IND** -> **FIMM CTR**</span>: "Estimate, QFA63, IBMAT time 33, F360"  
     <span class="coldline">**FIMM CTR** -> **IND**</span>: "QFA63, F360"
 
+### Flow
+#### ENR -> Flow
+Advise the flow controller when:
+
+- A taxi call is received for flights bound for a Maestro airport. FMP will insert the flight into the sequence from the pending list.
+- A runway other than the assigned runway is required.
+- Route changes occur (re-routing to a new feeder fix)
+- The Recompute, Desequence, or Swap function will be used. Enroute can perform these actions, but Flow must be advised when they occur.
+
+Flow may advise when they are performing large changes to the sequence by sending internal coordination messages.
+
+#### APP -> Flow
+Advise the flow controller when:
+
+- A taxi call is received for flights within the TMA bound for a Maestro airport. FMP will insert the flight into the sequence from the pending list.
+- An aircraft conducts a missed approach or go-around.
+- The Insert, Move, Swap, or Desequence functions will be used. Approach can perform these actions, but Flow must be advised when they occur.
+
 ### OCTA Coordination
 For any aircraft transiting **to or from** uncontrolled airspace (ie: Class G, VFR Class E), heads-up coordination is **not required**. However, a **5 minute** change parameter applies to any aircraft that change level, route, or taxi within **5 minutes** of the next sector's airspace.
