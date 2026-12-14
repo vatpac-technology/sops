@@ -79,12 +79,16 @@ Here is a complete list of standard annotations controllers should be entering i
 | Issued instruction | (instruction)< | F< |
 | Projected landing time | L(time) | L06 |
 | Projected landing time with delay | L(time)/(time after delay) | L06/09 |
+| Runway and STAR | (runway)(STAR identifier letter)<br />Omit when all aircraft, or all aircraft via the same feeder fix, are assigned the same runway and STAR | 23A<br />03X |
 | Stream to Follow (10nm / 2mins) | F/(Callsign) | F/QFA462 |
+| Radar vectors | Delay to be absorbed by radar vectors from Approach | RV |
 | Hold at position | H/(position) | H/SHARK |
 | Hold at position with stack departure time | H/(position)/(time) | H/DORSU/33 |
 | Descend at minimum speed | | MIN |
 | Descend at maximum speed | Also cancels all speed restrictions | MX |
 | Cancel all speed restrictions  | | CSR |
+| Maintain given speed or greater until level | (speed)G/(level in thousands of feet) | 320G/6 |
+| Track shortening | (waypoint)<br />Aircraft to be given track shortening direct to the named waypoint | VATRO |
 
 ## Miscellaneous
 | Information | Meaning and Usage | Example |
