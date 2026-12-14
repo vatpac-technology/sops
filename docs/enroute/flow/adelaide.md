@@ -22,7 +22,7 @@
 - A competent pilot may be issued the appropriate Victor/Xray/Whiskey STAR in lieu of the Alpha STAR to reduce track miles.
 
 !!! tip
-    When flowing using the Arrivals List Window, AFL may use the abbreviations listed in the [TBD page](../melbourne/TBD/#star-assignment) to prescribe certain STARs and Runways.
+    When flowing using the Arrivals List Window, AFL may use the abbreviations listed in the [TBD page](../../melbourne/TBD/#star-assignment) to prescribe certain STARs and Runways.
 
 ## Flow Tables
 The tables below give an estimated time **in minutes** from the **Feeder Fix** to the **Threshold**.
