@@ -331,7 +331,7 @@ In this instance, a controller may coordinate any:
 | **NLR** | No Lateral Restrictions | Additional coordination must be done for any **level** changes |
 
 !!! tip
-    See [Annotations](../../client/annotations/) for a complete list of label annotations.
+    See [Annotations](../../controller-skills/annotations/) for a complete list of label annotations.
 
 ### Offering your Airspace
 As you scan your **Announced Bay** and the airspace surrounding your sector, you may notice aircraft who will only clip a small portion of your airspace.
