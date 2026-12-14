@@ -50,7 +50,7 @@ The helipads are part of the manoeuvring area and controlled by RK ADC. Any heli
 !!! phraseology 
     **RK ADC**: "CHOP11, Western Helipad, cleared to land."  
     
-Helicopters may also request clearance to land on Taxiway N. RK ADC will provide takeoff or landing clearance following [appropriate coordination with SMC](../../../controller-skills/coordination/#helicopter-operations-in-smc-jurisdiction).
+Helicopters may also request clearance to land on Taxiway N. RK ADC will provide takeoff or landing clearance following [appropriate coordination with SMC](../../../controller-skills/coordination/#helicopter-movements-in-smc-jurisdiction).
 
 ## SID Selection
 Aircraft planned via **BUDGI** and **TARES** shall be assigned the **Procedural SID** that terminates at the appropriate SID terminus. Aircraft tracking to the north or south and **not** planned via any of these waypoints shall receive amended routing via the most appropriate SID terminus, unless the pilot indicates they are unable to accept a Procedural SID.

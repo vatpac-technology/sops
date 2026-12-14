@@ -86,7 +86,7 @@ The following subsectors are responsible for issuing STAR clearance.
 | ---- | ----- | -------- | ----- |
 | WON  | PORTS<br>RAZZI | All     | |
 
-Aircraft should primarily be assigned the RAZZI STAR. The PORTS STAR may be issued in lieu of the RAZZI STAR to reduce track miles and [assist with the flow](../../../terminal/melbourne/#flow).
+Aircraft should primarily be assigned the RAZZI STAR. The PORTS STAR may be issued in lieu of the RAZZI STAR to reduce track miles and [assist with the flow](../../flow/melbourne/).
 
 #### Sequencing
 WON is responsbile for sequencing arrivals from the south into YMML.

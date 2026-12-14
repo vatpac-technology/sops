@@ -122,7 +122,7 @@ The helipad is part of the manoeuvring area and controlled by DN ADC. Any helico
 !!! phraseology 
     **DN ADC**: "CHOP71, Eastern Helipad, cleared to land"  
     
-Military aircraft may also request clearance to land on Taxiway A or Taxiway C. Both locations are within the manoeuvring area, and DN ADC will provide takeoff or landing clearance following [appropriate coordination with SMC](../../../controller-skills/coordination/#helicopter-operations-in-smc-jurisdiction).
+Military aircraft may also request clearance to land on Taxiway A or Taxiway C. Both locations are within the manoeuvring area, and DN ADC will provide takeoff or landing clearance following [appropriate coordination with SMC](../../../controller-skills/coordination/#helicopter-movements-in-smc-jurisdiction).
     
 ### Departures
 DN ACD will issue airways clearance for all helicopters, including those on a helicopter route. The helicopter route title should be recorded in the **global ops field** and the route waypoints should be added to the FDR route, as below.
