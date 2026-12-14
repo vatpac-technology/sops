@@ -48,7 +48,7 @@ If instrument approaches are nominated on the ATIS, HUO will reroute inbound IFR
 These routes keep arrivals within CTA and away from the departure streams.
 
 !!! tip
-    In some situations, it may be beneficial to process aircraft from the north via the DGA/visual approach for a circuit join to RWY 32L, as a form of track shortening. See [Local Knowledge](#local-knowledge) for more.
+    In some situations, it may be beneficial to process aircraft from the north via the DGA/visual approach for a circuit join to RWY 32L, as a form of track shortening. See [Local Knowledge](../../enroute/flow/tasmania/#local-knowledge) for more.
 
     Likewise, it may be necessary to process aircraft via the RNP (and above routing) for sequencing/separation. Coordination with HUO must take place in either case.
 	

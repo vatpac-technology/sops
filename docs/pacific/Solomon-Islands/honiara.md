@@ -39,6 +39,6 @@ All other aircraft coming from TSN(COL)/NVVVA CTA will be **heads-up** Coordinat
 	<span class="hotline">**COL** -> **AGGG FIS**</span>: "Copy, no traffic"  
 
 ### AYPM/NFFF (Oceanic)
-It is not possible for aircraft transiting from AGGG airspace to directly enter AYPM or NFFF controlled airspace; all transits will remain OCTA. As per [standard OCTA coordination procedures](../../controller-skills/coordination/#octa-coordination) no coordination is required, provided there are no changes to route or level within **5 mins** to boundary.
+It is not possible for aircraft transiting from AGGG airspace to directly enter AYPM or NFFF controlled airspace; all transits will remain OCTA. As per [standard OCTA coordination procedures](../../../controller-skills/coordination/#octa-coordination) no coordination is required, provided there are no changes to route or level within **5 mins** to boundary.
 
 <!---## Charts--->

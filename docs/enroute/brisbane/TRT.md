@@ -97,7 +97,7 @@ Non-participating aircraft intending to transit an activated SUA should be rerou
 #### Bradshaw Field Training Area SUA
 The Bradshaw Field Training Area is contained within three volumes of SUA: R268 Koolendong, R269 Angalarri North, and R270 Angalarri South; all `SFC-NOTAM`. The area is used for extensive army training and operations based at Nackaroo Airfield (YNKR). R269 and R270 are wholly located in the TRS subsector, while R268 extends slightly into KIY.
 
-When all three restricted areas are activated, they are referred to collectively as *'Bradshaw'*. Aircraft intending to operate in adjoining SUA should be notified *'[Bradshaw Active](../../../terminal/tindal/#bradshaw-delamere-active)'* with their clearance.
+When all three restricted areas are activated, they are referred to collectively as *'Bradshaw'*. Aircraft intending to operate in adjoining SUA should be notified *'[Bradshaw Active](../../../terminal/tindal/#bradshawdelamere-active)'* with their clearance.
 
 #### Delamere Air Weapons Range SUA
 The Delamere Air Weapons Range is contained within three volumes of SUA: 
@@ -108,7 +108,7 @@ The Delamere Air Weapons Range is contained within three volumes of SUA:
 
 The range is used for a variety of bombing and live-firing training exercises, and is wholly located within the TRS subsector.
 
-When all three restricted areas are activated, they are referred to collectively as *'Delamere'*. Aircraft intending to operate in adjoining SUA should be notified *'[Delamere Active](../../../terminal/tindal/#bradshaw-delamere-active)'* with their clearance.
+When all three restricted areas are activated, they are referred to collectively as *'Delamere'*. Aircraft intending to operate in adjoining SUA should be notified *'[Delamere Active](../../../terminal/tindal/#bradshawdelamere-active)'* with their clearance.
 
 #### M821-M824 Curtin
 The M821-M824 Curtin [MOAs](../../../controller-skills/sua/#military-operating-areas) are located over YCIN, `F200-F600`, located entirely in ASH airspace. 

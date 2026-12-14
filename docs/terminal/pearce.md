@@ -148,7 +148,7 @@ The PE TMA and adjoining SUAs contain multiple segmented training areas to facil
   <figcaption>PE Training Areas</figcaption>
 </figure>
 
-The 'A' inner training areas (with designator ending in 'I') extend from 15NM to 30NM PEA TAC, and the 'A' outer training areas (with designator ending in 'O') extend from 30NM to 45NM PEA TAC. The 'B', 'C', and 'D' training areas extend beyond 45NM PEA TAC, and the 'G' training area extends from 40NM PEA TAC to 70NM PH VOR, within the [M161 MOA](../../terminal/pearce/#m161-pearce).
+The 'A' inner training areas (with designator ending in 'I') extend from 15NM to 30NM PEA TAC, and the 'A' outer training areas (with designator ending in 'O') extend from 30NM to 45NM PEA TAC. The 'B', 'C', and 'D' training areas extend beyond 45NM PEA TAC, and the 'G' training area extends from 40NM PEA TAC to 70NM PH VOR, within the [M161 MOA](../../enroute/melbourne/HYD/#m161-pearce).
 
 PEA is not responsible for assigning training areas, or ensuring separation between aircraft operations between areas.
 

@@ -28,17 +28,17 @@ Handovers should include all the information necessary for the controller 'takin
 #### Runways
 
 - What runways are in use?
-- Are any [special runway modes](./runwaymanagement), such as SODPROPS or LAHSO, in operation?
+- Are any [special runway modes](../runwaymanagement/), such as SODPROPS or LAHSO, in operation?
 
 #### Airspace (or Area of Responsibility)
 
 - What is your current area of responsibility?
 - What top-down services are you providing?
 - *For SMCs/ADCs*
-    - Have any runways been [released to SMC](./coordination/#runway-releases)?
+    - Have any runways been [released to SMC](../coordination/#runway-releases)?
 - *For Enroute/TCU*
-    - Where are you [extending](./extending)?
-    - Are there any active [SUAs](./sua)?
+    - Where are you [extending](../extending/)?
+    - Are there any active [SUAs](../sua/)?
 
 #### Weather
 
@@ -72,7 +72,7 @@ Handovers should include all the information necessary for the controller 'takin
 		
 		"**Runways**: Runways 24 and 21 are in use for arrivals, Runway 21 is in use for departures.  
 
-		**Area of Responsibility**: PH ACD is online, and we are implementing the [Pushback Requests on ACD](./grounddelaymanagement/#pushback-requests-on-acd) procedure. PH SMC E is offline, so we are responsibile for all taxiways. ADC has not released any runways to us.
+		**Area of Responsibility**: PH ACD is online, and we are implementing the [Pushback Requests on ACD](../grounddelaymanagement/#pushback-requests-on-acd) procedure. PH SMC E is offline, so we are responsibile for all taxiways. ADC has not released any runways to us.
 
 		**Weather**: Weather is fine, nothing to report.
 
@@ -97,7 +97,7 @@ Handovers should include all the information necessary for the controller 'takin
 
 		**Frequencies**: We are using 120.5.
 
-		**Traffic**: QLK31D has been cleared to land Runway 34R. VOZ882 is at holding point A6, runway 34L, but has not yet reported ready. RSCU207 has been cleared the [CAPE BANKS 5 INBOUND](../aerodromes/classc/sydney/#arrivals) and will report at the Container Terminal.   
+		**Traffic**: QLK31D has been cleared to land Runway 34R. VOZ882 is at holding point A6, runway 34L, but has not yet reported ready. RSCU207 has been cleared the [CAPE BANKS 5 INBOUND](../../aerodromes/classc/sydney/#arrivals) and will report at the Container Terminal.   
 		
 		**Outstanding Matters**: SMC owns the ATIS, and information X is current.  	
 	
