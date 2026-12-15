@@ -64,23 +64,23 @@ Visual approaches should be nominated on the ATIS when the current meteorologica
   <figcaption>Visual Approach Cloud Base</figcaption>
 </figure>
 
-If the cloud base or visibility does not allow for visual approaches, an instrument approach should be nominated on the ATIS. Some SOPs will dictate local procedures regarding particular instrument approach procedures which should be included on the ATIS. If in doubt, include `EIA` (Expect Instrument Approach) in the ATIS.
+If the cloud base or visibility does not allow for visual approaches, an instrument approach should be nominated on the ATIS. Some SOPs will dictate local procedures regarding particular instrument approach procedures which should be included on the ATIS. If in doubt, include `EXP INSTR APCH` in the ATIS.
 
 !!! tip
     See [ATIS Abbreviations](./atis.md) for a full list of abbreviations which can be used in the ATIS.
 
-## Runway Changes
-Whilst runway changes have minimal impact on aerodrome controllers, they can drastically increase the workload for TCU controllers and have large flow on effects for enroute controllers. All runway changes should (where possible) be carefully planned and communicated, to ensure all surrounding sectors are aware of the impending change.
+## Runway Mode Changes
+Whilst runway mode changes have minimal impact on aerodrome controllers, they can drastically increase the workload for TCU controllers and have large flow on effects for enroute controllers. All runway mode changes should (where possible) be carefully planned and communicated, to ensure all surrounding sectors are aware of the impending change.
 
 !!! warning "Important"
-    Runway changes involve all types of controllers (from Delivery to Enroute), so a large amount of coordination is required. All coordination should be done on a **point-to-point** basis, so remember to pass on any relevant details to any controllers above/around you as necessary.
+    Runway mode changes involve all types of controllers (from Delivery to Enroute), so a large amount of coordination is required. All coordination should be done on a **point-to-point** basis, so remember to pass on any relevant details to any controllers above/around you as necessary.
 
-    E.g. ADC talks to TCU, then TCU talks to ENR, then ENR talks to any subsectors/surrounding sectors as required.
+    E.g. ADC talks to TCU, then TCU talks to FMP/ENR, then ENR talks to any subsectors/surrounding sectors as required.
 
 ### Planned Configuration Change
 The aerodrome controller in charge of the ATIS should frequently check the METAR/TAF to identify trends and any anticipated wind shifts. If a change of runway is expected (e.g. with the forecast passing of a front), controllers should anticipate this change.
 
-Discuss the event with the overlying TCU controller/s and nominate a time from which the new runway configuration will be used. It can be helpful to identify the last arrival who will use the current runway mode, so that both Tower and Approach have a definite change point. Once this coordination has been completed, update the ATIS and include an expectation of a runway change in the `OPR INFO` field. This should include the expected time of change and the new runway mode to be used. The TCU controller should coordinate with Enroute, who will amend any STAR clearances for aircraft projected to land after the nominated time.
+Discuss the event with the overlying TCU controller/s and nominate a time from which the new runway configuration will be used. It can be helpful to identify the last arrival who will use the current runway mode, so that both Tower and Approach have a definite change point. Once this coordination has been completed, update the ATIS and include an expectation of a runway change in the `OPR INFO` field. This should include the expected time of change and the new runway mode to be used. The TCU controller should coordinate with Enroute (or Flow, if they are online), who will amend any STAR clearances and resequence aircraft projected to land after the nominated time.
 
 !!! phraseology
     <span class="hotline">**SY ADC** -> **SAN**</span>: "The tailwind component is starting to increase a bit and the TAF indicates the wind's going to keep swinging around. Thoughts on changing to runway 34s from time 30?"  
@@ -116,16 +116,19 @@ In response to coordination from Tower, or on making their own assessment of the
 - Coordinate with Enroute to advise of change
 - Not allow an aircraft to approach within **10nm** of the reciprocal runway end until the last arrival has landed on the old runway. This is to consider the go around case.
 
-#### Enroute
-In response to coordination from the TCU, Enroute controllers should:
+#### Enroute/Flow
+In response to coordination from the TCU, Enroute (and Flow when online) controllers should:
 
+##### Sequencing
 - Record the last and first arrivals in the tag if they own applicable tags (using `LAST` and `FIRST` respectively)
 - Build a **5 minute** gap in the sequence between the last arrival to use the current config and the first arrival to use the new config
-- Reassign STAR clearances to any aircraft projected to land after the change as required
-- Continue issuing STAR clearances to subsequent aircraft using the new runway config
 
 !!! tip
     There is often a need to delay aircraft to achieve the required 5 minute gap between last and first arrivals, so utilise all available resources to minimise the flow on delay to other aircraft, such as evenly spreading traffic across parallel runways if able.
+
+##### STAR Clearances
+- Reassign STAR clearances to any aircraft projected to land after the change as required
+- Continue issuing STAR clearances to subsequent aircraft using the new runway config
 
 ## Runway Separation Standards
 Refer to [Runway Separation Standards](../../separation-standards/runway/)
