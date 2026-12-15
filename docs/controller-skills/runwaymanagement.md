@@ -113,11 +113,11 @@ In response to coordination from Tower, or on making their own assessment of the
 
 - Nominate last arrival to use the current runway config and record in tag (`LAST`) if they own the tag
 - Nominate the first arrival to use the new runway config and record in tag (`FIRST`) if they own the tag
-- Coordinate with Enroute to advise of change
+- Coordinate with Enroute (and Flow, if they are online) to advise of change
 - Not allow an aircraft to approach within **10nm** of the reciprocal runway end until the last arrival has landed on the old runway. This is to consider the go around case.
 
 #### Enroute/Flow
-In response to coordination from the TCU, Enroute (and Flow when online) controllers should:
+In response to coordination from the TCU, Enroute (and Flow, if they are online) controllers should:
 
 ##### Sequencing
 - Record the last and first arrivals in the tag if they own applicable tags (using `LAST` and `FIRST` respectively)
