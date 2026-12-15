@@ -18,7 +18,7 @@ There is no separate flow position for the Darwin TCU. The aerodrome shall be fl
 ## Local Knowledge
 - Aircraft may be assigned the Whiskey STAR to reduce track miles
 - Non-jet aircraft may be assigned runway 18/36 (when suitable) to increase arrival rate
-- LAHSO runway mode will increase arrival rate when aircraft of different categories are inbound (see [activation prerequisites](../../terminal/darwin/#lahso) for specific LAHSO approvals required)
+- LAHSO runway mode will increase arrival rate when aircraft of different categories are inbound (see [activation prerequisites](../../../terminal/darwin/#lahso) for specific LAHSO approvals required)
 
 ## Flow Tables
 The tables below give an estimated time **in minutes** from the **Feeder Fix** to the **Threshold**.

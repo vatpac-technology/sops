@@ -63,7 +63,7 @@ Flow Data can be entered in to the **Global Ops Info** field of the aircraft, wh
   <figcaption>Arrivals List Window</figcaption>
 </figure>
 
-[Sequencing/Flow Abbreviations](../../client/annotations/#sequencingflow) should be used to manage the sequence.
+[Sequencing/Flow Abbreviations](../../controller-skills/annotations/#sequencingflow) should be used to manage the sequence.
 
 !!! example
     `L54/57 17W CSR<`
@@ -119,7 +119,7 @@ For information only, the following approximate time gains and losses achieved b
 | 180  |  | +3 MIN |
 
 !!! tip
-    Refer to [Annotations](../../client/annotations/#speed-control) for info regarding Label data pertaining to speed control sequencing.
+    Refer to [Annotations](../../controller-skills/annotations/#speed-control) for info regarding Label data pertaining to speed control sequencing.
 
 ### Relative speeds
 When using speed control for aircraft on *climb* with similar climb profiles, using the **same speed** as an instruction to both pilots is a good rule of thumb to ensure the speeds will open at all times (Eg, Lead aircraft: 280kts or Greater, Following aircraft: 280kts or Less). 
