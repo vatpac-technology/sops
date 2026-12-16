@@ -97,8 +97,7 @@ Aircraft being transferred to the following sectors shall be told to Expect STAR
 | MUN | TBD | YPAD, YPED | |
 | GTH | OXL | YMML, YMAV | |
 | OXL | BLA | YSCB | |
-| GTH | GUN | YSSY | Non-Jets only |
-| OXL | GTH | YSSY | Jets only |
+| GTH | GUN | YSSY | |
 | GTH | KAT | YSWS | |
 
 !!! tip
